@@ -1,0 +1,288 @@
+.footer {
+  width: 100%;
+  background-color: #000000;
+  font-family: 'Roboto', sans-serif;
+  padding: 80px 0 64px;
+}
+
+.footer-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+  padding-bottom: 80px;
+}
+
+.newsletter-text {
+  flex: 1;
+}
+
+.newsletter-title {
+  font-size: 24px;
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+
+.newsletter-subtitle {
+  font-size: 14px;
+  color: #a3a3a3;
+  line-height: 1.5;
+}
+
+.newsletter-formulario {
+  flex: 1;
+  max-width: 560px;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.newsletter-input {
+  flex: 1;
+  background-color: #000000;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.newsletter-input::placeholder {
+  color: #a3a3a3;
+}
+
+.newsletter-input:focus {
+  border-color: #666666;
+}
+
+.newsletter-submit {
+  background: transparent;
+  border: none;
+  color: #a3a3a3;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 8px 4px;
+  transition: color 0.2s ease;
+}
+
+.newsletter-submit:hover {
+  color: #ffffff;
+}
+
+.newsletter-submit i {
+  font-size: 11px;
+}
+
+.newsletter-legales {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #a3a3a3;
+}
+
+.newsletter-legales a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.newsletter-legales a:hover {
+  color: #d4d4d4;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+}
+
+.footer-columna {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.footer-heading {
+  font-size: 13px;
+  font-weight: 400;
+  color: #8e8e8e;
+  margin-bottom: 14px;
+}
+
+.footer-grupo ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-grupo a {
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-grupo a:hover {
+  color: #a3a3a3;
+}
+
+.footer-bottom {
+  max-width: 1320px;
+  margin: 64px auto 0;
+  padding: 24px 0 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Roboto', sans-serif;
+  box-sizing: border-box;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-socials a {
+  color: #ffffff;
+  font-size: 18px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: opacity 0.2s ease;
+}
+
+.footer-socials a:hover {
+  opacity: 0.7;
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #e5e5e5;
+}
+
+.footer-legal a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-legal a:hover {
+  color: #a3a3a3;
+}
+
+.footer-lang-btn {
+  background-color: #141414;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.footer-lang-btn:hover {
+  background-color: #242424;
+}
+
+.footer-lang-btn i {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.lang-primary {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.lang-secondary {
+  color: #a3a3a3;
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  .footer {
+    padding: 56px 0 40px;
+  }
+
+  .footer-container {
+    padding: 0 20px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 48px;
+  }
+
+  .newsletter-formulario {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .newsletter-submit {
+    align-self: flex-start;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    margin-top: 48px;
+    padding: 24px 0 0;
+  }
+
+  .footer-socials {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .footer-legal {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
